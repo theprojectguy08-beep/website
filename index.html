@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProjectHub | Premium Academic Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-weight/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">thepro<span>J</span>ectguy</a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#projects">Browse Projects</a></li>
+                <li><a href="#features">Why Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>Accelerate Your Learning with Ready-to-Deploy Projects</h1>
+            <p>High-quality, fully documented, and verified academic projects designed by experts to help you ace your curriculum.</p>
+            <a href="#projects" class="btn-primary">Explore Shop</a>
+        </div>
+    </header>
+
+    <section id="projects" class="shop-section">
+        <h2 class="section-title">Available Projects</h2>
+        
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="ml">Machine Learning</button>
+            <button class="filter-btn" data-filter="web">Web Dev</button>
+            <button class="filter-btn" data-filter="python">Python/Core</button>
+        </div>
+
+        <div class="product-grid">
+            <div class="product-card" data-category="ml">
+                <div class="card-badge">Top Seller</div>
+                <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+                <h3>Advanced Fracture Detection System</h3>
+                <p>A deep learning model using TensorFlow and Keras designed to detect bone fractures from X-ray medical imaging with high accuracy.</p>
+                <div class="price-tag">$49.99</div>
+                <button class="btn-secondary">View Details</button>
+            </div>
+
+            <div class="product-card" data-category="web">
+                <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                <h3>E-Commerce Platform Template</h3>
+                <p>A sleek, minimal, and fully responsive frontend layout tailored for retail environments featuring dynamic product grids.</p>
+                <div class="price-tag">$29.99</div>
+                <button class="btn-secondary">View Details</button>
+            </div>
+
+            <div class="product-card" data-category="python">
+                <div class="card-icon"><i class="fa-solid fa-network-wired"></i></div>
+                <h3>Automated Network Packet Sniffer</h3>
+                <p>A core Python network analysis tool capable of capturing, decoding, and logging network packets for cybersecurity analysis.</p>
+                <div class="price-tag">$34.99</div>
+                <button class="btn-secondary">View Details</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features-section">
+        <h2 class="section-title">Why Students Trust ProjectHub</h2>
+        <div class="features-grid">
+            <div class="feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <h3>Verified Code</h3>
+                <p>Every single project is strictly tested to guarantee it runs flawlessly straight out of the box.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-file-lines"></i>
+                <h3>Full Documentation</h3>
+                <p>Includes comprehensive setup guides, source code explanations, and architecture diagrams.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-headset"></i>
+                <h3>Deployment Support</h3>
+                <p>Got stuck? Our technical support team is available to guide you through environment setups.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>&copy; 2026 ProjectHub. Built for developers and students alike.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
